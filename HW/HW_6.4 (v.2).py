@@ -15,7 +15,6 @@ DARES = [
     "Скажи комплімент гравцеві праворуч."
 ]
 
-# --- Функції ---
 def get_player_names():
     players = input("Введіть імена гравців через кому: ").split(",")
     clean_players = []
@@ -46,7 +45,7 @@ def truth_or_dare():
         print("Немає гравців!")
         return
 
-    results = [[] for _ in players]  # список списків для результатів
+    results = [[] for _ in players]
     round_num = 1
 
     while True:
@@ -62,7 +61,7 @@ def truth_or_dare():
                 print("Невірний вибір, пропуск ходу.")
                 results[i].append("Невірний вибір")
 
-        # Показати результати
+
         print("\n--- Результати ---")
         for player, acts in zip(players, results):
             print(f"{player}:")
@@ -76,5 +75,4 @@ def truth_or_dare():
         round_num += 1
 
 
-# --- Запуск ---
 truth_or_dare()
